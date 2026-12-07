@@ -118,8 +118,7 @@ demo.queue().launch(
 gr.close_all()
 ```
 ### OUTPUT:
-<img width="923" height="338" alt="{EBAE52F8-CAB3-4DBA-B651-65DBED9B2709}" src="https://github.com/user-attachments/assets/6d6cf704-0beb-47ee-9de5-7827ba1f0add" />
-
+<img width="773" height="213" alt="{8F4E98D3-1D8B-4CD0-AF5C-9963A1EACFD7}" src="https://github.com/user-attachments/assets/f818948f-321c-4bcb-b501-43dfff496e7b" />
 
 
 
